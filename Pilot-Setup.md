@@ -1,0 +1,1 @@
+TBD, but TL;DR: if your community has set this up on the servers you fly on, you don't need to do anything. If you want every trap logged regardless of server you're flying on, consider setting up the client-side hook. See below for details. Once they exist, ya know.
