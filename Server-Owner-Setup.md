@@ -30,5 +30,9 @@ The `central server` may be run anywhere, but must be reachable by pilots and th
 
 **E** + **F**: When using the `client-side hook` (which is optional), tracks can be sent to `Central A` even when not on Community A's server (this is configurable by the community)
 
+# Requirements
+You must have Tacview installed on the server, and real-time export must be enabled.
+Python 3 is also required.
+
 # Setup
 TODO
