@@ -14,7 +14,7 @@ The `server hook` must run on the same machine as the DCS server.
 The `hub` may be run anywhere, but must be reachable by pilots and the server hook.
 
 # Architecture
-<img width="802" height="672" alt="dcs-lso drawio (3)" src="https://github.com/user-attachments/assets/69934ae0-6d7a-491f-b82a-0a57b347a6a1" />
+<img width="802" height="672" alt="dcs-lso drawio (4)" src="https://github.com/user-attachments/assets/a04b9a58-4da1-4ae3-9cc9-221fff74fba2" />
 
 * `Server Hook` here refers to component #1
 * `Pilot Hook` refers to component #2 and is optional
