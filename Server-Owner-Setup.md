@@ -1,8 +1,3 @@
-# What is it?
-TODO
-
-# Usage
-
 # Components
 The full setup is made of three main components:
 1. A server-side collector ("server hook"), which receives events from Tacview on the DCS server and provides landing guidance over SRS
@@ -36,3 +31,5 @@ Python 3 is also required.
 
 # Setup
 TODO
+
+# Configuring
