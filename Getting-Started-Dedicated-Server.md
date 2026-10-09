@@ -78,8 +78,6 @@ The live calls are set on the hub, per server agent. Ask the hub admin to run `b
   "callouts": {
     "enabled": true,
     "srs": {"host": "127.0.0.1", "port": 5002, "coalition": 2, "name": "LSO"},
-    "frequency_mhz": 127.5,
-    "modulation": "AM",
     "listen": true,
     "case": "auto"
   }
