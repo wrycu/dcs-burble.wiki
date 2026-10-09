@@ -86,6 +86,16 @@ The live calls are set on the hub, per server agent. Ask the hub admin to run `b
 }
 ```
 
+## 8. Get your pilots on the pilot hook
+
+Your server can grade every pass on its own, but it only sees its copy of each pilot's jet. That's good enough for the approach, but not for the wire: unless the pilot uses carrier comms, their pass won't have one.
+
+The [pilot hook](Getting-Started-Pilot#install-the-pilot-hook-optional) fixes that. It records the pilot's own jet in their DCS and sends it to the hub, which grades it against your server's carrier. Pilots who install it get:
+
+- **the wire on their traps,** with or without carrier comms (unless the stop was too close between two wires to call);
+- **the best grading:** their real AOA, about 50 times a second;
+- **their passes on other servers** too, including servers that don't run Burble.
+
 ## Updating Burble
 
 ```bash
