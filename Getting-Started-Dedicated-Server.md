@@ -65,7 +65,7 @@ Or, run the same command by hand:
 
 ```bash
 uv run --extra listen burble agent --work-dir ~/burble-data/server1/collector \
-    --dcs-log "<Saved Games>/<DCS folder>/Logs/dcs.log" --tacview-password <password> \
+    --dcs-log "<Saved Games>/<DCS folder>/Logs/dcs.log" \
     --voice-dir ~/burble-data/voice/clips-ryan --listen-model ~/burble-data/vosk-model-small-en-us-0.15
 ```
 
