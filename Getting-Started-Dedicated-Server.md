@@ -1,5 +1,3 @@
-# Getting started: dedicated server
-
 This sets up Burble next to a DCS dedicated server: it enables live LSO calls over SRS, and every pass gets sent to your community's hub. The examples are for Linux with dcs-server-wine (systemd user services, one DCS instance called `server1`); Windows works the same way with Windows paths.
 
 You need:
