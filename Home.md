@@ -1,5 +1,3 @@
-# Getting started
-
 Burble is a **complete** LSO for DCS carrier ops. It watches every pass, talks pilots down over SRS, grades each landing, and keeps a greenie board with a trap sheet for every pass.
 
 ## Pieces
