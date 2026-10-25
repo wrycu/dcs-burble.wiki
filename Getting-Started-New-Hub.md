@@ -40,6 +40,7 @@ BURBLE_OTHER_SERVERS=shown
 Using systemd:
 
 ```bash
+mkdir -p ~/.config/systemd/user
 cp ~/dcs-burble/deploy/systemd/burble-hub.service ~/.config/systemd/user/
 systemctl --user daemon-reload
 systemctl --user enable --now burble-hub
