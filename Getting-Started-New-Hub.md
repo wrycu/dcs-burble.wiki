@@ -47,6 +47,7 @@ cp ~/dcs-burble/deploy/systemd/burble-hub.service ~/.config/systemd/user/
 # if needed, run this first: export XDG_RUNTIME_DIR=/run/user/$(id -u)
 systemctl --user daemon-reload
 systemctl --user enable --now burble-hub
+systemctl --user start burble-agent
 ```
 
 Without systemd:
