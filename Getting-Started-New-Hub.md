@@ -40,6 +40,8 @@ BURBLE_OTHER_SERVERS=shown
 Using systemd:
 
 ```bash
+# as an account with sudo rights:
+sudo loginctl enable-linger burble
 mkdir -p ~/.config/systemd/user
 cp ~/dcs-burble/deploy/systemd/burble-hub.service ~/.config/systemd/user/
 # if needed, run this first: export XDG_RUNTIME_DIR=/run/user/$(id -u)
